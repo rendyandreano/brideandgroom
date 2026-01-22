@@ -1,0 +1,295 @@
+/* vendorpage.css */
+body {
+    margin: 0;
+    font-family: 'Poppins', Arial, sans-serif;
+    background-color: #ffffff;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #E5DDC5;
+}
+
+header .logo img {
+    width: 100px;
+}
+
+header nav a {
+    margin: 0 55px;
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    justify-content: space-between;
+}
+
+/* Gaya dasar untuk dropdown */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+/* Gaya untuk tombol dropdown */
+.dropdown-button {
+    background: none;
+    border: none;
+    padding: 0 30px;
+    cursor: pointer;
+}
+
+.dropdown-button img.profile-logo {
+    width: 70px; /* Sesuaikan ukuran logo profil */
+    height: 70px; /* Sesuaikan ukuran logo profil */
+    border-radius: 50%; /* Membuat logo profil berbentuk lingkaran */
+}
+
+/* Konten dropdown */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #E5DDC5;
+    min-width: 120px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+    text-align: center;
+    border-radius: 15px;
+    align-items: center;
+}
+
+.dropdown-content a {
+    color: #000000;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-content a:hover {
+    background-color: #fd9090;
+    border-radius: 15px;
+}
+
+/* Menampilkan dropdown saat hover */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.vendor-hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 100px 20px;
+    background-image: url('Object/vendorheader.jpeg');
+    background-size: cover;
+    color: #fff;
+}
+
+.vendor-hero .hero-text {
+    max-width: 600px;
+}
+
+.vendor-hero h1 {
+    font-size: 35px;
+    color: #ffffff;
+}
+
+.vendor-hero h1 span {
+    color: #ffffff;
+}
+
+.vendor-hero p {
+    font-size: 23px;
+    color: #ffffff;
+    margin: 20px -40px;
+}
+
+.vendor-hero p span {
+    font-size: 23px;
+    color: #fff;
+    margin: 0;
+    display: block; /* Ensure each span is on a new line */
+    line-height: 1.5; /* Adjust the line height for better readability */
+}
+
+.controls {
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    margin-left: 30px;
+    margin-right: 10px;
+}
+
+.checkbox {
+    margin-left: 0%;
+}
+
+.sort-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.sort-buttons button {
+    background-color: #f28c8c;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 20px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.sortby-dropdown {
+    background-color: #f28c8c;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 20px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.sortby-dropdown option {
+    background-color: #fff;
+    color: #000;
+    border: none;
+}
+
+.search-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 20px;
+}
+
+.search-container input {
+    padding: 5px 360px 5px 30px; /* Padding atas, kanan, bawah 5px, kiri 10px */
+    border: 1px solid #f28c8c;
+    border-radius: 5px;
+    width: 100%; /* Menambahkan lebar agar input mengambil ruang penuh */
+    box-sizing: border-box; /* Memastikan padding tidak mempengaruhi lebar total */
+}
+
+.search-button {
+    background-color: #0349FD;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    margin-right: 0px ;
+}
+
+.search-button:hover {
+    background-color: #002954;
+}
+
+.delete-chat {
+    background: none;
+    border: none;
+    cursor: pointer;
+    margin-left: 0px;
+}
+
+.delete-chat img {
+    width: 20px;
+}
+
+.vendor-list {
+    padding: 50px 20px;
+}
+
+.vendor-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(3, auto);
+    gap: 10px;
+    justify-content: center;
+    margin: 0 30px 0 30px;
+}
+
+.vendor-item {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    background: none;
+    border: none;
+    box-shadow: none;
+    justify-content: space-between;
+}
+
+.vendor-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+}
+
+.vendor-item h3 {
+    font-size: 20px;
+    margin: 10px 0 5px;
+}
+
+.vendor-item p {
+    margin: 5px 0;
+    font-size: 15px;
+}
+
+.vendor-item h4 {
+    font-weight:lighter;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.vendor-item p span {
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.vendor-item h5 {
+    font-weight: lighter;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.vendor-item button {
+    background-color: #38cd38;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    margin-right: 0px ;
+}
+
+.vendor-item button:hover {
+    background-color: #0056b3;
+}
+
+footer {
+    background-color: #D8AE7E;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+.footer-links a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 20px;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.footer-links img {
+    margin: 0 5px 0 10px;
+}

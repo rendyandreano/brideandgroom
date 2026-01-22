@@ -1,0 +1,260 @@
+body {
+    margin: 0;
+    font-family:'Poppins', Arial, sans-serif;
+    background-color: #ffffff;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #E5DDC5;
+}
+
+header .logo img {
+    width: 100px;
+}
+
+header nav a {
+    margin: 0 55px;
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    justify-content: space-between;
+}
+
+header .login-signup button {
+    background: none;
+    border: none;
+}
+
+header .login-signup button a {
+    padding: 10px 20px;
+    background-color: #ff7575;
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+header .login-signup button a:hover {
+    background-color: #0056b3;
+}
+
+main .hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 100px 20px;
+    background-image: url('Object/Header.png');
+    background-size: cover;
+    color: #fff;
+}
+
+main .hero .hero-text {
+    max-width: 600px;
+}
+
+main .hero h1 {
+    font-size: 20px;
+    margin: 0;
+    color: #000;
+    margin-bottom: -30px;
+}
+
+main .hero h2 {
+    color: #AF8300;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: -30px;
+}
+
+main .hero h2 span {
+    color: #000;
+}
+
+main .hero p {
+    font-size: 23px;
+    margin: 20px 0;
+    white-space: nowrap;
+    color: #000;
+    margin-top: 25px;
+}
+
+main .hero button {
+    background: none;
+    border: none;
+    margin: 100px 0 0 0;
+}
+
+main .hero button a {
+    padding: 10px 20px;
+    background-color: #ff7575;
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 30px;
+    margin-bottom: 0px;
+    text-decoration: none;
+}
+
+main .hero button a:hover {
+    background-color: #0056b3;
+}
+
+.vendors {
+    text-align: left;
+    padding: 50px 20px;
+}
+
+.vendors h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    margin-left: 30px;
+    width: 500px;
+}
+
+.vendors h2 span {
+    display: block;
+    margin-top: 0px;
+    font-size: 30px;
+}
+
+.vendors-description {
+    max-width: 600px;
+    margin: -100px auto -10px;
+    margin-right:20px;
+    color: #666;
+    text-align: left;
+}
+
+.vendor-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(3, auto);
+    gap: 10px;
+    justify-content: center;
+    margin: 0 30px 0 30px;
+}
+
+.vendor-item {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    background: none;
+    border: none;
+    box-shadow: none;
+    justify-content: space-between;
+}
+
+.vendor-item img {
+    width: 250px;
+    height: 167px;
+    border-radius: 20px;
+}
+
+.vendor-item h3 {
+    font-size: 24px;
+    margin: 10px 0 5px;
+}
+
+.vendor-item h3 button {
+    font-size: 20px;
+    margin: 10px 0 5px;
+    cursor: pointer;
+    border: none;
+    background: none;
+    font-family: 'poppins', Arial, sans-serif;
+    margin-top: -20px;
+    font-weight: bold;
+}
+
+.vendor-item p {
+    margin: 5px 0;
+    font-size: 13px;
+}
+
+.vendor-item p span {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.see-more {
+    padding: 10px 20px;
+    background-color: #ffffff;
+    color: #000;
+    border: 1px solid #000;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 605px;
+    text-decoration:none;
+}
+
+.see-more:hover {
+    background-color: #000;
+    color: #fff;
+}
+
+.see-more a {
+    text-decoration: none;
+    color: #000;
+}
+
+.explore-more {
+    padding: 10px 20px;
+    background: none;
+    color: #000000;
+    border: 1px solid #000;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 18px;
+    margin-top: 0px;
+    margin-bottom: 40px;
+    margin-left: 570px;
+    text-decoration: none;
+}
+
+.explore-more a {
+    text-decoration: none;
+    color: #000;
+}
+
+footer {
+    background-color: #D8AE7E;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+.footer-links a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 25px;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+footer select {
+    background-color: #fff;
+    border: 1px solid #000;
+    border-radius: 5px;
+}
+
+.footer-links img {
+    margin: 0 5px 0 10px;
+}

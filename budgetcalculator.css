@@ -1,0 +1,173 @@
+body {
+    margin: 0;
+    font-family:'Poppins', Arial, sans-serif;
+    background-color: #ffffff;
+    background-image: url(Object/Bacground\ calculator.avif);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: rgba(229, 221, 197, 0.467);
+}
+
+header .logo img {
+    width: 100px;
+}
+
+header nav a {
+    margin: 0 55px;
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    justify-content: space-between;
+}
+
+/* Gaya dasar untuk dropdown */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+/* Gaya untuk tombol dropdown */
+.dropdown-button {
+    background: none;
+    border: none;
+    padding: 0 30px;
+    cursor: pointer;
+}
+
+.dropdown-button img.profile-logo {
+    width: 70px; /* Sesuaikan ukuran logo profil */
+    height: 70px; /* Sesuaikan ukuran logo profil */
+    border-radius: 50%; /* Membuat logo profil berbentuk lingkaran */
+}
+
+/* Konten dropdown */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #E5DDC5;
+    min-width: 120px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+    text-align: center;
+    border-radius: 15px;
+    align-items: center;
+}
+
+.dropdown-content a {
+    color: #000000;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-content a:hover {
+    background-color: #fd9090;
+    border-radius: 15px;
+}
+
+/* Menampilkan dropdown saat hover */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.budget-calculator {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.budget-calculator h1 {
+    font-size: 36px;
+    color: #000000;
+}
+
+.budget-calculator p {
+    color: #000000;
+    margin-bottom: 50px;
+}
+
+#budget-form {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #ffffff63;
+    padding: 60px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button[type="button"] {
+    padding: 10px 20px;
+    background-color: #007BFF;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button[type="button"]:hover {
+    background-color: #0056b3;
+}
+
+.result {
+    margin-top: 20px;
+}
+
+.result h2 {
+    font-size: 24px;
+    color: #000000;
+}
+
+footer {
+    background-color: #d8ae7e9a;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+.footer-links a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 25px;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+footer select {
+    background-color: #fff;
+    border: 1px solid #000;
+    border-radius: 5px;
+}
+
+.footer-links img {
+    margin: 0 5px 0 10px;
+}
